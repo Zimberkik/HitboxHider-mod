@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.hitboxhider.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HitboxHiderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
